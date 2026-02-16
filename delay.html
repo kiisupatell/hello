@@ -1,0 +1,31 @@
+<html>
+<head>
+<script src="C:\sybca\tisaa\jquery.min.js">
+</script>
+<script>
+$(document).ready(function(){
+$("#btn1").click(function(){
+$("div").animate({"height:150px"});
+$("div").animate({"width:150px"});
+$("div").delay(1200).animate({
+width:"300px", padding:"30px"});
+});
+});
+</script>
+<style>
+#d{
+display:block;
+width:200px;
+height:100px;
+background-color:green;
+font-size:30px;
+padding:10px;
+}
+</style>
+</head>
+<div id="d">geeks for geeks!</div>
+<p>
+<button id="btn1">click me!</button>
+</p>
+</body>
+</html>
